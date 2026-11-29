@@ -3,7 +3,7 @@
   "title": "RBA Kids — результаты и турнирные таблицы",
   "source_name": "Rostov Basketball Association | RBA",
   "source_url": "https://vk.com/rba_rostov_basketball",
-  "generated_at": "2026-11-23T20:03:31",
+  "generated_at": "2026-11-29T21:20:19",
   "seasons": [
    "2024/2025",
    "2025/2026",
@@ -4061,6 +4061,44 @@
    "venue": "ПАНФИЛОВА 4",
    "source_post": "https://vk.com/wall-165244874_7022",
    "source_image": "p7022_5.jpg"
+  },
+  {
+   "date": "28.11.2026",
+   "iso_date": "2026-11-28",
+   "time": "09:50",
+   "season": "2026/2027",
+   "group": "2012",
+   "league": "rba_kids",
+   "home": "УЛЬТИМАТУМ 2012",
+   "away": "ГБУ РО СШОР №5",
+   "home_key": "ультиматум",
+   "away_key": "сшор № 5",
+   "home_display": "УЛЬТИМАТУМ 2012",
+   "away_display": "ГБУ РО СШОР №5",
+   "score": null,
+   "kind": "announcement",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7069",
+   "source_image": "p7069_3.jpg"
+  },
+  {
+   "date": "28.11.2026",
+   "iso_date": "2026-11-28",
+   "time": "11:20",
+   "season": "2026/2027",
+   "group": "2010",
+   "league": "rba_kids",
+   "home": "РОСТОВ-ПАПА",
+   "away": "РУСИЧ 2010",
+   "home_key": "ростов-папа",
+   "away_key": "русич",
+   "home_display": "РОСТОВ-ПАПА",
+   "away_display": "РУСИЧ 2010",
+   "score": null,
+   "kind": "announcement",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7069",
+   "source_image": "p7069_16.jpg"
   }
  ],
  "standings": {

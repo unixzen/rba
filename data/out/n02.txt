@@ -1,0 +1,51 @@
+file: p7069_16.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: - | kind: announcement
+
+file: p7069_17.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: - | kind: announcement
+
+file: p7069_18.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: - | kind: announcement
+
+file: p7069_19.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: - | kind: announcement
+
+file: p7069_20.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: - | kind: announcement
+
+file: p7069_21.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: - | kind: announcement
+
+file: p7069_3.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: - | kind: announcement
+
+file: p7069_4.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: - | kind: announcement
+
+file: p7069_5.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: - | kind: announcement
+
+file: p7069_6.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: - | kind: announcement
+
+file: p7069_7.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: - | kind: announcement
+
+file: p7069_8.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: - | kind: announcement
+
+file: p7069_9.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: - | kind: announcement
