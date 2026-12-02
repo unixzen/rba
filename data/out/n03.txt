@@ -1,0 +1,55 @@
+file: p6958_0.jpg
+type: match_card
+date: 08.11.2026 | time: 09:30 | venue: ПАНФИЛОВА 4 | home: КАТЮША 2016-2 | away: БАГИРА 2016 | score: 46:17 | kind: result
+
+file: p6958_1.jpg
+type: match_card
+date: 08.11.2026 | time: 09:30 | venue: ПАНФИЛОВА 4 | home: КАТЮША 2016-2 | away: БАГИРА 2016 | score: 46:17 | kind: result
+
+file: p6958_2.jpg
+type: match_card
+date: 08.11.2026 | time: 10:45 | venue: ПАНФИЛОВА 4 | home: КАТЮША 2016-1 | away: I.S.B.A. 2016 | score: 38:23 | kind: result
+
+file: p6958_3.jpg
+type: match_card
+date: 08.11.2026 | time: 12:00 | venue: ПАНФИЛОВА 4 | home: ПРОРЫВ 2014 | away: БАТАЙСК 2014 | score: 10:39 | kind: result
+
+file: p6958_4.jpg
+type: match_card
+date: 08.11.2026 | time: 13:15 | venue: ПАНФИЛОВА 4 | home: ПРОРЫВ 2012 | away: ИМПУЛЬС 2012 | score: 39:19 | kind: result
+
+file: p6958_5.jpg
+type: match_card
+date: 08.11.2026 | time: 14:30 | venue: ПАНФИЛОВА 4 | home: ЕРМАК 2012 | away: ФОРВАРД 2012-2 | score: 40:36 | kind: result
+
+file: p7001_0.jpg
+type: match_card
+date: 14.11.2026 | time: 10:00 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ | away: ФОРВАРД 2012-2 | score: 78:50 | kind: result
+
+file: p7001_1.jpg
+type: match_card
+date: 14.11.2026 | time: 10:00 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ | away: ФОРВАРД 2012-2 | score: 78:50 | kind: result
+
+file: p7001_2.jpg
+type: match_card
+date: 15.11.2026 | time: 09:30 | venue: ПАНФИЛОВА 4 | home: СПАРТА 2014 | away: ГБУ РО СШОР №5 | score: 78:19 | kind: result
+
+file: p7001_3.jpg
+type: match_card
+date: 15.11.2026 | time: 10:40 | venue: ПАНФИЛОВА 4 | home: I.S.B.A. 2016 | away: БАГИРА 2016 | score: 31:63 | kind: result
+
+file: p7001_4.jpg
+type: match_card
+date: 15.11.2026 | time: 11:50 | venue: ПАНФИЛОВА 4 | home: I.S.B.A.2012 | away: СШ №7-2 | score: 40:16 | kind: result
+
+file: p7001_5.jpg
+type: match_card
+date: 15.11.2026 | time: 13:00 | venue: ПАНФИЛОВА 4 | home: I.S.B.A. 2012 | away: СШ №7-1 | score: 28:36 | kind: result
+
+file: p7022_0.jpg
+type: match_card
+date: 21.11.2026 | time: 09:30 | venue: ПАНФИЛОВА 4 | home: ЕРМАК 2014 | away: ГБУ РО СШОР №5 | score: 73:27 | kind: result
+
+file: p7022_1.jpg
+type: match_card
+date: 21.11.2026 | time: 09:30 | venue: ПАНФИЛОВА 4 | home: ЕРМАК 2014 | away: ГБУ РО СШОР №5 | score: 73:27 | kind: result

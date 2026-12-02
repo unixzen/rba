@@ -37,10 +37,12 @@ done = set()
 for f in glob.glob("data/out/*.txt"):
     done |= set(re.findall(r"file:\s*(\S+)", open(f, encoding="utf-8").read()))
 untr = [m for m in man if m["file"] not in done and os.path.exists("img/" + m["file"])]
+# same size filter as batch_new.py: tiny variants (<=10 КБ) are never transcribed
+need = [m for m in untr if os.path.getsize("img/" + m["file"]) > 10000]
 print(f"постов ВК:            {len(posts)}")
 print(f"постов с картинками:  {len(imgs)}")
 print(f"карточек скачано:     {len(man)}")
-print(f"не распознано:        {len(untr)}")
+print(f"не распознано:        {len(need)} (плюс {len(untr)-len(need)} мелких ≤10 КБ, не распознаются)")
 games = json.load(open("data/games.json"))
 print(f"матчей в базе:        {len(games)}")
 EOF

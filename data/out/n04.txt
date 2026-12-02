@@ -1,0 +1,71 @@
+file: p7039_0.jpg
+type: match_card
+date: 22.11.2026 | time: 09:30 | venue: ПАНФИЛОВА 4 | home: СПАРТА 2014 | away: КОНСТАНТИНОВСК (имя обрезано краем изображения; логотип БК УРОЖАЙ) | score: 41:31 | kind: result
+
+file: p7039_1.jpg
+type: match_card
+date: 22.11.2026 | time: 09:30 | venue: ПАНФИЛОВА 4 | home: СПАРТА 2014 | away: КОНСТАНТИНОВСК (имя обрезано краем изображения; логотип БК УРОЖАЙ) | score: 41:31 | kind: result
+
+file: p7039_2.jpg
+type: match_card
+date: 22.11.2026 | time: 10:50 | venue: ПАНФИЛОВА 4 | home: КАТЮША 2014 | away: КОНСТАНТИНОВСК (имя обрезано краем изображения; логотип БК УРОЖАЙ) | score: 32:38 | kind: result
+
+file: p7039_3.jpg
+type: match_card
+date: 22.11.2026 | time: 12:10 | venue: ПАНФИЛОВА 4 | home: ФОРВАРД 2010-1 | away: РОСТОВ - ПАПА | score: 53:51 | kind: result
+
+file: p7039_4.jpg
+type: match_card
+date: 22.11.2026 | time: 13:30 | venue: ПАНФИЛОВА 4 | home: ФОРВАРД 2012-2 | away: ИМПУЛЬС 2012 | score: 68:12 | kind: result
+
+file: p7065_0.jpg
+type: table
+Игрок: ИЛЬЯ КУРОЧКИН
+Статистика игрока:
+| Показатель | Значение |
+|---|---|
+| PTS | 2 |
+| REB | 1 |
+| STL | 2 |
+Матч (финал): MEMPHIS GRIZZLIES 80 : 50 PORTLAND TRAIL BLAZERS, статус FINAL, победа MEMPHIS GRIZZLIES (WIN)
+Логотипы: RBA (справа сверху), Memphis Grizzlies (слева внизу), Portland Trail Blazers (справа внизу)
+
+file: p7065_1.jpg
+type: table
+Миниатюра (дубликат p7065_0.jpg).
+Игрок: ИЛЬЯ КУРОЧКИН
+Статистика игрока:
+| Показатель | Значение |
+|---|---|
+| PTS | 2 |
+| REB | 1 |
+| STL | 2 |
+Матч (финал): MEMPHIS GRIZZLIES 80 : 50 PORTLAND TRAIL BLAZERS, статус FINAL, победа MEMPHIS GRIZZLIES (WIN)
+
+file: p7069_0.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: — | kind: announcement
+
+file: p7069_1.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: — | kind: announcement
+
+file: p7069_10.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: — | kind: announcement
+
+file: p7069_11.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: — | kind: announcement
+
+file: p7069_13.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: — | kind: announcement
+
+file: p7069_14.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: — | kind: announcement
+
+file: p7069_15.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: — | kind: announcement

@@ -3,7 +3,7 @@
   "title": "RBA Kids — результаты и турнирные таблицы",
   "source_name": "Rostov Basketball Association | RBA",
   "source_url": "https://vk.com/rba_rostov_basketball",
-  "generated_at": "2026-12-02T21:31:59",
+  "generated_at": "2026-12-02T23:30:03",
   "seasons": [
    "2024/2025",
    "2025/2026",
@@ -3987,6 +3987,215 @@
    "source_image": "p6954_6.jpg"
   },
   {
+   "date": "08.11.2026",
+   "iso_date": "2026-11-08",
+   "time": "09:30",
+   "season": "2026/2027",
+   "group": "2016",
+   "league": "rba_kids",
+   "home": "КАТЮША 2016-2",
+   "away": "БАГИРА 2016",
+   "home_key": "катюша 2016-2",
+   "away_key": "багира",
+   "home_display": "КАТЮША 2016-2",
+   "away_display": "БАГИРА 2016",
+   "score": "46:17",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_6958",
+   "source_image": "p6958_0.jpg"
+  },
+  {
+   "date": "08.11.2026",
+   "iso_date": "2026-11-08",
+   "time": "10:45",
+   "season": "2026/2027",
+   "group": "2016",
+   "league": "rba_kids",
+   "home": "КАТЮША 2016-1",
+   "away": "I.S.B.A. 2016",
+   "home_key": "катюша 2016-1",
+   "away_key": "исба",
+   "home_display": "КАТЮША 2016-1",
+   "away_display": "I.S.B.A. 2016",
+   "score": "38:23",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_6958",
+   "source_image": "p6958_2.jpg"
+  },
+  {
+   "date": "08.11.2026",
+   "iso_date": "2026-11-08",
+   "time": "12:00",
+   "season": "2026/2027",
+   "group": "2014",
+   "league": "rba_kids",
+   "home": "ПРОРЫВ 2014",
+   "away": "БАТАЙСК 2014",
+   "home_key": "прорыв",
+   "away_key": "батайск",
+   "home_display": "ПРОРЫВ 2014",
+   "away_display": "БАТАЙСК 2014",
+   "score": "10:39",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_6958",
+   "source_image": "p6958_3.jpg"
+  },
+  {
+   "date": "08.11.2026",
+   "iso_date": "2026-11-08",
+   "time": "13:15",
+   "season": "2026/2027",
+   "group": "2012",
+   "league": "rba_kids",
+   "home": "ПРОРЫВ 2012",
+   "away": "ИМПУЛЬС 2012",
+   "home_key": "прорыв",
+   "away_key": "импульс",
+   "home_display": "ПРОРЫВ 2012",
+   "away_display": "ИМПУЛЬС 2012",
+   "score": "39:19",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_6958",
+   "source_image": "p6958_4.jpg"
+  },
+  {
+   "date": "08.11.2026",
+   "iso_date": "2026-11-08",
+   "time": "14:30",
+   "season": "2026/2027",
+   "group": "2012",
+   "league": "rba_kids",
+   "home": "ЕРМАК 2012",
+   "away": "ФОРВАРД 2012-2",
+   "home_key": "ермак",
+   "away_key": "форвард 2012-2",
+   "home_display": "ЕРМАК 2012",
+   "away_display": "ФОРВАРД 2012-2",
+   "score": "40:36",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_6958",
+   "source_image": "p6958_5.jpg"
+  },
+  {
+   "date": "14.11.2026",
+   "iso_date": "2026-11-14",
+   "time": "10:00",
+   "season": "2026/2027",
+   "group": "2012",
+   "league": "rba_kids",
+   "home": "УЛЬТИМАТУМ",
+   "away": "ФОРВАРД 2012-2",
+   "home_key": "ультиматум",
+   "away_key": "форвард 2012-2",
+   "home_display": "УЛЬТИМАТУМ",
+   "away_display": "ФОРВАРД 2012-2",
+   "score": "78:50",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7001",
+   "source_image": "p7001_0.jpg"
+  },
+  {
+   "date": "15.11.2026",
+   "iso_date": "2026-11-15",
+   "time": "09:30",
+   "season": "2026/2027",
+   "group": "2014",
+   "league": "rba_kids",
+   "home": "СПАРТА 2014",
+   "away": "ГБУ РО СШОР №5",
+   "home_key": "спарта",
+   "away_key": "сшор № 5",
+   "home_display": "СПАРТА 2014",
+   "away_display": "ГБУ РО СШОР №5",
+   "score": "78:19",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7001",
+   "source_image": "p7001_2.jpg"
+  },
+  {
+   "date": "15.11.2026",
+   "iso_date": "2026-11-15",
+   "time": "10:40",
+   "season": "2026/2027",
+   "group": "2016",
+   "league": "rba_kids",
+   "home": "I.S.B.A. 2016",
+   "away": "БАГИРА 2016",
+   "home_key": "исба",
+   "away_key": "багира",
+   "home_display": "I.S.B.A. 2016",
+   "away_display": "БАГИРА 2016",
+   "score": "31:63",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7001",
+   "source_image": "p7001_3.jpg"
+  },
+  {
+   "date": "15.11.2026",
+   "iso_date": "2026-11-15",
+   "time": "11:50",
+   "season": "2026/2027",
+   "group": "2012",
+   "league": "rba_kids",
+   "home": "I.S.B.A.2012",
+   "away": "СШ №7-2",
+   "home_key": "исба",
+   "away_key": "сш № 7-2",
+   "home_display": "I.S.B.A.2012",
+   "away_display": "СШ №7-2",
+   "score": "40:16",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7001",
+   "source_image": "p7001_4.jpg"
+  },
+  {
+   "date": "15.11.2026",
+   "iso_date": "2026-11-15",
+   "time": "13:00",
+   "season": "2026/2027",
+   "group": "2012",
+   "league": "rba_kids",
+   "home": "I.S.B.A. 2012",
+   "away": "СШ №7-1",
+   "home_key": "исба",
+   "away_key": "сш № 7-1",
+   "home_display": "I.S.B.A. 2012",
+   "away_display": "СШ №7-1",
+   "score": "28:36",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7001",
+   "source_image": "p7001_5.jpg"
+  },
+  {
+   "date": "21.11.2026",
+   "iso_date": "2026-11-21",
+   "time": "09:30",
+   "season": "2026/2027",
+   "group": "2014",
+   "league": "rba_kids",
+   "home": "ЕРМАК 2014",
+   "away": "ГБУ РО СШОР №5",
+   "home_key": "ермак",
+   "away_key": "сшор № 5",
+   "home_display": "ЕРМАК 2014",
+   "away_display": "ГБУ РО СШОР №5",
+   "score": "73:27",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7022",
+   "source_image": "p7022_0.jpg"
+  },
+  {
    "date": "21.11.2026",
    "iso_date": "2026-11-21",
    "time": "10:50",
@@ -4063,6 +4272,82 @@
    "source_image": "p7022_5.jpg"
   },
   {
+   "date": "22.11.2026",
+   "iso_date": "2026-11-22",
+   "time": "09:30",
+   "season": "2026/2027",
+   "group": "2014",
+   "league": "rba_kids",
+   "home": "СПАРТА 2014",
+   "away": "КОНСТАНТИНОВСК (имя обрезано краем изображения; логотип БК УРОЖАЙ)",
+   "home_key": "спарта",
+   "away_key": "константиновск (имя обрезано краем изображения; логотип бк урожай)",
+   "home_display": "СПАРТА 2014",
+   "away_display": "КОНСТАНТИНОВСК (имя обрезано краем изображения; логотип БК УРОЖАЙ)",
+   "score": "41:31",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7039",
+   "source_image": "p7039_0.jpg"
+  },
+  {
+   "date": "22.11.2026",
+   "iso_date": "2026-11-22",
+   "time": "10:50",
+   "season": "2026/2027",
+   "group": "2014",
+   "league": "rba_kids",
+   "home": "КАТЮША 2014",
+   "away": "КОНСТАНТИНОВСК (имя обрезано краем изображения; логотип БК УРОЖАЙ)",
+   "home_key": "катюша",
+   "away_key": "константиновск (имя обрезано краем изображения; логотип бк урожай)",
+   "home_display": "КАТЮША 2014",
+   "away_display": "КОНСТАНТИНОВСК (имя обрезано краем изображения; логотип БК УРОЖАЙ)",
+   "score": "32:38",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7039",
+   "source_image": "p7039_2.jpg"
+  },
+  {
+   "date": "22.11.2026",
+   "iso_date": "2026-11-22",
+   "time": "12:10",
+   "season": "2026/2027",
+   "group": "2010",
+   "league": "rba_kids",
+   "home": "ФОРВАРД 2010-1",
+   "away": "РОСТОВ - ПАПА",
+   "home_key": "форвард 2010-1",
+   "away_key": "ростов - папа",
+   "home_display": "ФОРВАРД 2010-1",
+   "away_display": "РОСТОВ - ПАПА",
+   "score": "53:51",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7039",
+   "source_image": "p7039_3.jpg"
+  },
+  {
+   "date": "22.11.2026",
+   "iso_date": "2026-11-22",
+   "time": "13:30",
+   "season": "2026/2027",
+   "group": "2012",
+   "league": "rba_kids",
+   "home": "ФОРВАРД 2012-2",
+   "away": "ИМПУЛЬС 2012",
+   "home_key": "форвард 2012-2",
+   "away_key": "импульс",
+   "home_display": "ФОРВАРД 2012-2",
+   "away_display": "ИМПУЛЬС 2012",
+   "score": "68:12",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7039",
+   "source_image": "p7039_4.jpg"
+  },
+  {
    "date": "28.11.2026",
    "iso_date": "2026-11-28",
    "time": "09:50",
@@ -4075,11 +4360,11 @@
    "away_key": "сшор № 5",
    "home_display": "УЛЬТИМАТУМ 2012",
    "away_display": "ГБУ РО СШОР №5",
-   "score": null,
-   "kind": "announcement",
+   "score": "79:58",
+   "kind": "result",
    "venue": "ПАНФИЛОВА 4",
-   "source_post": "https://vk.com/wall-165244874_7069",
-   "source_image": "p7069_3.jpg"
+   "source_post": "https://vk.com/wall-165244874_7079",
+   "source_image": "p7079_2.jpg"
   },
   {
    "date": "28.11.2026",
@@ -4094,11 +4379,87 @@
    "away_key": "русич",
    "home_display": "РОСТОВ-ПАПА",
    "away_display": "РУСИЧ 2010",
-   "score": null,
-   "kind": "announcement",
+   "score": "84:81",
+   "kind": "result",
    "venue": "ПАНФИЛОВА 4",
-   "source_post": "https://vk.com/wall-165244874_7069",
-   "source_image": "p7069_16.jpg"
+   "source_post": "https://vk.com/wall-165244874_7079",
+   "source_image": "p7079_0.jpg"
+  },
+  {
+   "date": "29.11.2026",
+   "iso_date": "2026-11-29",
+   "time": "09:50",
+   "season": "2026/2027",
+   "group": "2012",
+   "league": "rba_kids",
+   "home": "ФОРВАРД 2012 - 2",
+   "away": "КАГАЛЬНИК 2012",
+   "home_key": "форвард 2012 - 2",
+   "away_key": "кагальник",
+   "home_display": "ФОРВАРД 2012 - 2",
+   "away_display": "КАГАЛЬНИК 2012",
+   "score": "57:39",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7079",
+   "source_image": "p7079_6.jpg"
+  },
+  {
+   "date": "29.11.2026",
+   "iso_date": "2026-11-29",
+   "time": "11:00",
+   "season": "2026/2027",
+   "group": "2014",
+   "league": "rba_kids",
+   "home": "ЕРМАК 2014",
+   "away": "БАТАЙСК 2014",
+   "home_key": "ермак",
+   "away_key": "батайск",
+   "home_display": "ЕРМАК 2014",
+   "away_display": "БАТАЙСК 2014",
+   "score": "84:16",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7079",
+   "source_image": "p7079_5.jpg"
+  },
+  {
+   "date": "29.11.2026",
+   "iso_date": "2026-11-29",
+   "time": "12:10",
+   "season": "2026/2027",
+   "group": "2014",
+   "league": "rba_kids",
+   "home": "ПРОРЫВ 2014",
+   "away": "БЕЛЫЕ АФАЛИНЫ",
+   "home_key": "прорыв",
+   "away_key": "белые афалины",
+   "home_display": "ПРОРЫВ 2014",
+   "away_display": "БЕЛЫЕ АФАЛИНЫ",
+   "score": "20:28",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7079",
+   "source_image": "p7079_4.jpg"
+  },
+  {
+   "date": "29.11.2026",
+   "iso_date": "2026-11-29",
+   "time": "13:20",
+   "season": "2026/2027",
+   "group": "2012",
+   "league": "rba_kids",
+   "home": "ПРОРЫВ 2012",
+   "away": "БЕЛЫЕ АФАЛИНЫ",
+   "home_key": "прорыв",
+   "away_key": "белые афалины",
+   "home_display": "ПРОРЫВ 2012",
+   "away_display": "БЕЛЫЕ АФАЛИНЫ",
+   "score": "40:21",
+   "kind": "result",
+   "venue": "ПАНФИЛОВА 4",
+   "source_post": "https://vk.com/wall-165244874_7079",
+   "source_image": "p7079_3.jpg"
   }
  ],
  "standings": {
@@ -4857,14 +5218,38 @@
     {
      "team": "БЕЛЫЕ АФАЛИНЫ",
      "key": "белые афалины",
-     "played": 6,
-     "wins": 1,
+     "played": 7,
+     "wins": 2,
      "losses": 5,
-     "scored": 177,
-     "conceded": 424,
-     "diff": -247,
-     "points": 7,
+     "scored": 205,
+     "conceded": 444,
+     "diff": -239,
+     "points": 9,
      "place": 1
+    },
+    {
+     "team": "СПАРТА 2014",
+     "key": "спарта",
+     "played": 4,
+     "wins": 4,
+     "losses": 0,
+     "scored": 328,
+     "conceded": 78,
+     "diff": 250,
+     "points": 8,
+     "place": 2
+    },
+    {
+     "team": "ЕРМАК 2014",
+     "key": "ермак",
+     "played": 3,
+     "wins": 3,
+     "losses": 0,
+     "scored": 205,
+     "conceded": 79,
+     "diff": 126,
+     "points": 6,
+     "place": 3
     },
     {
      "team": "Урожай (Константиновск)",
@@ -4876,7 +5261,7 @@
      "conceded": 127,
      "diff": 68,
      "points": 6,
-     "place": 2
+     "place": 4
     },
     {
      "team": "ЮНОСТЬ",
@@ -4888,19 +5273,55 @@
      "conceded": 108,
      "diff": 43,
      "points": 5,
-     "place": 3
+     "place": 5
     },
     {
-     "team": "СПАРТА",
-     "key": "спарта",
-     "played": 2,
-     "wins": 2,
-     "losses": 0,
-     "scored": 209,
-     "conceded": 28,
-     "diff": 181,
+     "team": "БАТАЙСК 2014",
+     "key": "батайск",
+     "played": 3,
+     "wins": 1,
+     "losses": 2,
+     "scored": 72,
+     "conceded": 149,
+     "diff": -77,
      "points": 4,
-     "place": 4
+     "place": 6
+    },
+    {
+     "team": "ПРОРЫВ 2014",
+     "key": "прорыв",
+     "played": 4,
+     "wins": 0,
+     "losses": 4,
+     "scored": 35,
+     "conceded": 268,
+     "diff": -233,
+     "points": 4,
+     "place": 7
+    },
+    {
+     "team": "КАТЮША 2014",
+     "key": "катюша",
+     "played": 2,
+     "wins": 1,
+     "losses": 1,
+     "scored": 92,
+     "conceded": 59,
+     "diff": 33,
+     "points": 3,
+     "place": 8
+    },
+    {
+     "team": "КОНСТАНТИНОВСК (имя обрезано краем изображения; логотип БК УРОЖАЙ)",
+     "key": "константиновск (имя обрезано краем изображения; логотип бк урожай)",
+     "played": 2,
+     "wins": 1,
+     "losses": 1,
+     "scored": 69,
+     "conceded": 73,
+     "diff": -4,
+     "points": 3,
+     "place": 9
     },
     {
      "team": "УЛЬТИМАТУМ",
@@ -4912,7 +5333,7 @@
      "conceded": 17,
      "diff": 89,
      "points": 2,
-     "place": 5
+     "place": 10
     },
     {
      "team": "ФОРВАРД - 2",
@@ -4924,55 +5345,19 @@
      "conceded": 23,
      "diff": 49,
      "points": 2,
-     "place": 6
+     "place": 11
     },
     {
-     "team": "КАТЮША 2014",
-     "key": "катюша",
-     "played": 1,
-     "wins": 1,
-     "losses": 0,
-     "scored": 60,
-     "conceded": 21,
-     "diff": 39,
-     "points": 2,
-     "place": 7
-    },
-    {
-     "team": "ЕРМАК 2014",
-     "key": "ермак",
-     "played": 1,
-     "wins": 1,
-     "losses": 0,
-     "scored": 48,
-     "conceded": 36,
-     "diff": 12,
-     "points": 2,
-     "place": 8
-    },
-    {
-     "team": "ПРОРЫВ 2014",
-     "key": "прорыв",
+     "team": "ГБУ РО СШОР №5",
+     "key": "сшор № 5",
      "played": 2,
      "wins": 0,
      "losses": 2,
-     "scored": 5,
-     "conceded": 201,
-     "diff": -196,
+     "scored": 46,
+     "conceded": 151,
+     "diff": -105,
      "points": 2,
-     "place": 9
-    },
-    {
-     "team": "БАТАЙСК 2014",
-     "key": "батайск",
-     "played": 1,
-     "wins": 0,
-     "losses": 1,
-     "scored": 17,
-     "conceded": 55,
-     "diff": -38,
-     "points": 1,
-     "place": 10
+     "place": 12
     }
    ],
    "unknown": [
@@ -5089,13 +5474,13 @@
     {
      "team": "I.S.B.A. 2016",
      "key": "исба",
-     "played": 5,
+     "played": 7,
      "wins": 4,
-     "losses": 1,
-     "scored": 225,
-     "conceded": 92,
-     "diff": 133,
-     "points": 9,
+     "losses": 3,
+     "scored": 279,
+     "conceded": 193,
+     "diff": 86,
+     "points": 11,
      "place": 1
     },
     {
@@ -5111,6 +5496,18 @@
      "place": 2
     },
     {
+     "team": "БАГИРА 2016",
+     "key": "багира",
+     "played": 3,
+     "wins": 1,
+     "losses": 2,
+     "scored": 109,
+     "conceded": 114,
+     "diff": -5,
+     "points": 4,
+     "place": 3
+    },
+    {
      "team": "УЛЬТИМАТУМ",
      "key": "ультиматум",
      "played": 3,
@@ -5120,7 +5517,7 @@
      "conceded": 171,
      "diff": -109,
      "points": 3,
-     "place": 3
+     "place": 4
     },
     {
      "team": "ИМПУЛЬС 2016",
@@ -5132,7 +5529,19 @@
      "conceded": 139,
      "diff": -110,
      "points": 3,
-     "place": 4
+     "place": 5
+    },
+    {
+     "team": "КАТЮША 2016-2",
+     "key": "катюша 2016-2",
+     "played": 1,
+     "wins": 1,
+     "losses": 0,
+     "scored": 46,
+     "conceded": 17,
+     "diff": 29,
+     "points": 2,
+     "place": 6
     },
     {
      "team": "КАТЮША 2016 - 2",
@@ -5144,7 +5553,19 @@
      "conceded": 33,
      "diff": 26,
      "points": 2,
-     "place": 5
+     "place": 7
+    },
+    {
+     "team": "КАТЮША 2016-1",
+     "key": "катюша 2016-1",
+     "played": 1,
+     "wins": 1,
+     "losses": 0,
+     "scored": 38,
+     "conceded": 23,
+     "diff": 15,
+     "points": 2,
+     "place": 8
     },
     {
      "team": "КАТЮША 2016 - 1",
@@ -5156,33 +5577,33 @@
      "conceded": 29,
      "diff": 8,
      "points": 2,
-     "place": 6
-    },
-    {
-     "team": "БАГИРА 2016",
-     "key": "багира",
-     "played": 1,
-     "wins": 0,
-     "losses": 1,
-     "scored": 29,
-     "conceded": 37,
-     "diff": -8,
-     "points": 1,
-     "place": 7
+     "place": 9
     }
    ],
    "2012": [
     {
      "team": "ЕРМАК 2012",
      "key": "ермак",
+     "played": 5,
+     "wins": 5,
+     "losses": 0,
+     "scored": 315,
+     "conceded": 174,
+     "diff": 141,
+     "points": 10,
+     "place": 1
+    },
+    {
+     "team": "УЛЬТИМАТУМ 2012",
+     "key": "ультиматум",
      "played": 4,
      "wins": 4,
      "losses": 0,
-     "scored": 275,
-     "conceded": 138,
+     "scored": 300,
+     "conceded": 163,
      "diff": 137,
      "points": 8,
-     "place": 1
+     "place": 2
     },
     {
      "team": "УСПЕХ 2012",
@@ -5194,31 +5615,55 @@
      "conceded": 225,
      "diff": 54,
      "points": 7,
-     "place": 2
-    },
-    {
-     "team": "УЛЬТИМАТУМ",
-     "key": "ультиматум",
-     "played": 2,
-     "wins": 2,
-     "losses": 0,
-     "scored": 143,
-     "conceded": 55,
-     "diff": 88,
-     "points": 4,
      "place": 3
     },
     {
      "team": "СШ №7-1",
      "key": "сш № 7-1",
+     "played": 4,
+     "wins": 2,
+     "losses": 2,
+     "scored": 199,
+     "conceded": 173,
+     "diff": 26,
+     "points": 6,
+     "place": 4
+    },
+    {
+     "team": "I.S.B.A. 2012",
+     "key": "исба",
+     "played": 3,
+     "wins": 2,
+     "losses": 1,
+     "scored": 128,
+     "conceded": 110,
+     "diff": 18,
+     "points": 5,
+     "place": 5
+    },
+    {
+     "team": "ПРОРЫВ 2012",
+     "key": "прорыв",
+     "played": 2,
+     "wins": 2,
+     "losses": 0,
+     "scored": 79,
+     "conceded": 40,
+     "diff": 39,
+     "points": 4,
+     "place": 6
+    },
+    {
+     "team": "ФОРВАРД 2012-2",
+     "key": "форвард 2012-2",
      "played": 3,
      "wins": 1,
      "losses": 2,
-     "scored": 163,
-     "conceded": 145,
-     "diff": 18,
+     "scored": 154,
+     "conceded": 130,
+     "diff": 24,
      "points": 4,
-     "place": 4
+     "place": 7
     },
     {
      "team": "РУСИЧ 2012",
@@ -5230,7 +5675,7 @@
      "conceded": 71,
      "diff": 51,
      "points": 3,
-     "place": 5
+     "place": 8
     },
     {
      "team": "УНИВЕРСИТЕТ 2012",
@@ -5242,7 +5687,19 @@
      "conceded": 78,
      "diff": 22,
      "points": 3,
-     "place": 6
+     "place": 9
+    },
+    {
+     "team": "СШ №7-2",
+     "key": "сш № 7-2",
+     "played": 3,
+     "wins": 0,
+     "losses": 3,
+     "scored": 46,
+     "conceded": 193,
+     "diff": -147,
+     "points": 3,
+     "place": 10
     },
     {
      "team": "АМТ 2012",
@@ -5254,45 +5711,93 @@
      "conceded": 297,
      "diff": -249,
      "points": 3,
-     "place": 7
+     "place": 11
     },
     {
-     "team": "I.S.B.A. 2012",
-     "key": "исба",
+     "team": "ФОРВАРД 2012 - 2",
+     "key": "форвард 2012 - 2",
      "played": 1,
      "wins": 1,
      "losses": 0,
-     "scored": 60,
-     "conceded": 58,
-     "diff": 2,
+     "scored": 57,
+     "conceded": 39,
+     "diff": 18,
      "points": 2,
-     "place": 8
+     "place": 12
     },
     {
-     "team": "СШ №7-2",
-     "key": "сш № 7-2",
+     "team": "ИМПУЛЬС 2012",
+     "key": "импульс",
      "played": 2,
      "wins": 0,
      "losses": 2,
-     "scored": 30,
-     "conceded": 153,
-     "diff": -123,
+     "scored": 31,
+     "conceded": 107,
+     "diff": -76,
      "points": 2,
-     "place": 9
+     "place": 13
+    },
+    {
+     "team": "КАГАЛЬНИК 2012",
+     "key": "кагальник",
+     "played": 1,
+     "wins": 0,
+     "losses": 1,
+     "scored": 39,
+     "conceded": 57,
+     "diff": -18,
+     "points": 1,
+     "place": 14
+    },
+    {
+     "team": "БЕЛЫЕ АФАЛИНЫ",
+     "key": "белые афалины",
+     "played": 1,
+     "wins": 0,
+     "losses": 1,
+     "scored": 21,
+     "conceded": 40,
+     "diff": -19,
+     "points": 1,
+     "place": 15
+    },
+    {
+     "team": "ГБУ РО СШОР №5",
+     "key": "сшор № 5",
+     "played": 1,
+     "wins": 0,
+     "losses": 1,
+     "scored": 58,
+     "conceded": 79,
+     "diff": -21,
+     "points": 1,
+     "place": 16
     }
    ],
    "2010": [
     {
      "team": "РУСИЧ 2010",
      "key": "русич",
+     "played": 3,
+     "wins": 2,
+     "losses": 1,
+     "scored": 259,
+     "conceded": 183,
+     "diff": 76,
+     "points": 5,
+     "place": 1
+    },
+    {
+     "team": "РОСТОВ-ПАПА",
+     "key": "ростов-папа",
      "played": 2,
      "wins": 2,
      "losses": 0,
-     "scored": 178,
-     "conceded": 99,
-     "diff": 79,
+     "scored": 156,
+     "conceded": 123,
+     "diff": 33,
      "points": 4,
-     "place": 1
+     "place": 2
     },
     {
      "team": "ФОРВАРД-1",
@@ -5303,18 +5808,6 @@
      "scored": 147,
      "conceded": 13,
      "diff": 134,
-     "points": 2,
-     "place": 2
-    },
-    {
-     "team": "РОСТОВ-ПАПА",
-     "key": "ростов-папа",
-     "played": 1,
-     "wins": 1,
-     "losses": 0,
-     "scored": 72,
-     "conceded": 42,
-     "diff": 30,
      "points": 2,
      "place": 3
     },
@@ -5331,6 +5824,30 @@
      "place": 4
     },
     {
+     "team": "ФОРВАРД 2010-1",
+     "key": "форвард 2010-1",
+     "played": 1,
+     "wins": 1,
+     "losses": 0,
+     "scored": 53,
+     "conceded": 51,
+     "diff": 2,
+     "points": 2,
+     "place": 5
+    },
+    {
+     "team": "РОСТОВ - ПАПА",
+     "key": "ростов - папа",
+     "played": 2,
+     "wins": 0,
+     "losses": 2,
+     "scored": 105,
+     "conceded": 113,
+     "diff": -8,
+     "points": 2,
+     "place": 6
+    },
+    {
      "team": "I.S.B.A. 2010",
      "key": "исба",
      "played": 2,
@@ -5340,19 +5857,7 @@
      "conceded": 170,
      "diff": -93,
      "points": 2,
-     "place": 5
-    },
-    {
-     "team": "РОСТОВ - ПАПА",
-     "key": "ростов - папа",
-     "played": 1,
-     "wins": 0,
-     "losses": 1,
-     "scored": 54,
-     "conceded": 60,
-     "diff": -6,
-     "points": 1,
-     "place": 6
+     "place": 7
     },
     {
      "team": "БАТАЙСК 2010",
@@ -5364,7 +5869,7 @@
      "conceded": 80,
      "diff": -16,
      "points": 1,
-     "place": 7
+     "place": 8
     },
     {
      "team": "ПРОРЫВ 2010",
@@ -5376,7 +5881,7 @@
      "conceded": 147,
      "diff": -134,
      "points": 1,
-     "place": 8
+     "place": 9
     }
    ]
   }

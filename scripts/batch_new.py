@@ -21,7 +21,23 @@ B = os.path.join(ROOT, "data", "batches")
 os.makedirs(B, exist_ok=True)
 for f in glob.glob(os.path.join(B, "n*.json")):
     os.remove(f)
+
+# Batch ids must never collide with existing transcriptions: update.sh skips
+# a batch when data/out/<id>.txt exists, so reusing n00.. would silently drop
+# the new batch (stale out file from a previous run covers different images).
+used = {os.path.splitext(os.path.basename(f))[0]
+        for f in glob.glob(os.path.join(ROOT, "data", "out", "n*.txt"))}
+
+def next_id(n):
+    while f"n{n:02d}" in used:
+        n += 1
+    used.add(f"n{n:02d}")
+    return n
+
 batches = [todo[i:i + 14] for i in range(0, len(todo), 14)]
-for i, b in enumerate(batches):
-    json.dump(b, open(os.path.join(B, f"n{i:02d}.json"), "w"), ensure_ascii=False, indent=1)
+n = 0
+for b in batches:
+    n = next_id(n)
+    json.dump(b, open(os.path.join(B, f"n{n:02d}.json"), "w"), ensure_ascii=False, indent=1)
+    n += 1
 print("batches:", len(batches), [len(b) for b in batches])

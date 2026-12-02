@@ -1,0 +1,43 @@
+file: p7079_0.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: 84:81 | kind: result
+
+file: p7079_1.jpg
+type: match_card
+date: 28.11.2026 | time: 11:20 | venue: ПАНФИЛОВА 4 | home: РОСТОВ-ПАПА | away: РУСИЧ 2010 | score: 84:81 | kind: result
+
+file: p7079_2.jpg
+type: match_card
+date: 28.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: УЛЬТИМАТУМ 2012 | away: ГБУ РО СШОР №5 | score: 79:58 | kind: result
+
+file: p7079_3.jpg
+type: match_card
+date: 29.11.2026 | time: 13:20 | venue: ПАНФИЛОВА 4 | home: ПРОРЫВ 2012 | away: БЕЛЫЕ АФАЛИНЫ | score: 40:21 | kind: result
+
+file: p7079_4.jpg
+type: match_card
+date: 29.11.2026 | time: 12:10 | venue: ПАНФИЛОВА 4 | home: ПРОРЫВ 2014 | away: БЕЛЫЕ АФАЛИНЫ | score: 20:28 | kind: result
+
+file: p7079_5.jpg
+type: match_card
+date: 29.11.2026 | time: 11:00 | venue: ПАНФИЛОВА 4 | home: ЕРМАК 2014 | away: БАТАЙСК 2014 | score: 84:16 | kind: result
+
+file: p7079_6.jpg
+type: match_card
+date: 29.11.2026 | time: 09:50 | venue: ПАНФИЛОВА 4 | home: ФОРВАРД 2012 - 2 | away: КАГАЛЬНИК 2012 | score: 57:39 | kind: result
+
+file: p7081_0.jpg
+type: photo
+note: Award ceremony photo: older man holding an orange "Родионовские сыроварни" gift bag with a young player in a Russia national team jersey, in a sports hall.
+
+file: p7081_1.jpg
+type: photo
+note: Award ceremony photo: man in a CSKA sweatshirt holding an orange "Родионовские сыроварни" gift bag with a young player in an RBA jersey, in a sports hall.
+
+file: p7081_2.jpg
+type: photo
+note: Award ceremony photo: bearded man in a black t-shirt holding an orange "Родионовские сыроварни" gift bag with a young player in a Russia national team jersey, in a sports hall.
+
+file: p7081_3.jpg
+type: photo
+note: Award ceremony photo: young player in an RBA jersey with a man in a plaid fleece holding an orange "Родионовские сыроварни" gift bag, in a sports hall.
