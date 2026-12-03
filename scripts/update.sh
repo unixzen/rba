@@ -56,13 +56,21 @@ do_batch()     { say "4/6 батчи";            python3 scripts/batch_new.py; 
 do_transcribe() {
   say "5/6 распознавание (pi-агенты)"
   python3 scripts/batch_new.py
+  pids=()
   for b in data/batches/n*.json; do
     [ -e "$b" ] || continue
     id="$(basename "$b" .json)"
     if [ -f "data/out/$id.txt" ]; then echo "$id уже готов"; continue; fi
-    echo "--- батч $id"
-    bash scripts/transcribe.sh "$id"
+    echo "--- батч $id (параллельно)"
+    bash scripts/transcribe.sh "$id" &
+    pids+=($!)
   done
+  rc=0
+  for p in "${pids[@]:-}"; do
+    [ -n "$p" ] || continue
+    wait "$p" || rc=1
+  done
+  [ "$rc" = "0" ] || echo "! некоторые батчи завершились с ошибкой — перезапустите: ./scripts/update.sh transcribe"
 }
 
 do_build() {
